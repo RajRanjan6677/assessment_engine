@@ -1,0 +1,264 @@
+/* src/pages/FormBuilder.module.css */
+
+.builderContainer {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 3rem 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.formCard {
+  background: #ffffff;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
+  width: 100%;
+  max-width: 800px; /* Constrains the form so it doesn't stretch too wide on desktop */
+}
+
+.header {
+  font-size: 2rem;
+  color: #0f172a;
+  margin-top: 0;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 1rem;
+}
+
+/* Assessment Details */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.titleInput {
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 0.75rem 0;
+  border: none;
+  border-bottom: 2px solid #e2e8f0;
+  color: #1e293b;
+  transition: border-color 0.2s;
+  background: transparent;
+}
+
+.titleInput::placeholder {
+  color: #94a3b8;
+  font-weight: normal;
+}
+
+.titleInput:focus {
+  outline: none;
+  border-bottom-color: #4a90e2;
+}
+
+.descriptionInput {
+  font-size: 1rem;
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  min-height: 100px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.descriptionInput:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.1);
+}
+
+/* Settings Bar */
+.settingsSection {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  background-color: #f1f5f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 3rem;
+  align-items: center;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  color: #475569;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.numberInput {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  width: 250px;
+}
+
+/* Questions Array */
+.questionsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.questionCard {
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #4a90e2; /* Blue accent line on the left */
+  border-radius: 8px;
+  padding: 2rem;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.questionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.questionNumber {
+  font-weight: bold;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.85rem;
+}
+
+.typeSelect {
+  padding: 0.5rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  background-color: #f8fafc;
+  font-weight: 500;
+  color: #334155;
+  cursor: pointer;
+}
+
+.questionInput {
+  width: 100%;
+  font-size: 1.15rem;
+  padding: 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  background-color: #f8fafc;
+}
+
+.questionInput:focus {
+  outline: none;
+  border-color: #4a90e2;
+  background-color: #ffffff;
+}
+
+/* Multiple Choice Options */
+.optionsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-left: 1rem;
+}
+
+.optionRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.bullet {
+  color: #94a3b8;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.optionInput {
+  flex-grow: 1;
+  padding: 0.65rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.addTextBtn {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  color: #4a90e2;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  margin-left: 1.5rem;
+}
+
+.addTextBtn:hover {
+  text-decoration: underline;
+}
+
+.correctAnswerInput {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #10b981; /* Green border to indicate grading */
+  background-color: #ecfdf5; /* Light green background */
+  border-radius: 6px;
+  color: #065f46;
+}
+
+.correctAnswerInput::placeholder {
+  color: #059669;
+  opacity: 0.7;
+}
+
+/* Bottom Actions */
+.actionsContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.secondaryBtn {
+  background-color: #ffffff;
+  color: #4a90e2;
+  border: 2px solid #4a90e2;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.secondaryBtn:hover {
+  background-color: #f0f7ff;
+}
+
+.primaryBtn {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.primaryBtn:hover {
+  background-color: #357abd;
+}
+
+.primaryBtn:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
